@@ -1,5 +1,5 @@
 # ai-ready-school-redesign
-# AI Ready School Redesign
+
 
 ## Problems Identified
 - Navigation is not very clear
